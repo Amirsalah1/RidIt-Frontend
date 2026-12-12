@@ -1,0 +1,277 @@
+/* RidIt styles: Bootstrap 5 dark theme + an amber brand colour */
+
+[data-bs-theme="dark"] {
+  --brand: #f5b301;
+  --brand-hover: #ffc933;
+  --bs-body-bg: #1a1d21;
+  --bs-tertiary-bg: #24282d;
+  --bs-link-color: #f5b301;
+  --bs-link-color-rgb: 245, 179, 1;
+  --bs-link-hover-color: #ffc933;
+  --bs-link-hover-color-rgb: 255, 201, 51;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Skip link shows only when focused with the keyboard */
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2000;
+  padding: 8px 12px;
+  background: var(--brand);
+  color: #1a1d21;
+  border-radius: 6px;
+}
+
+/* ---------- Brand ---------- */
+
+.brand-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: var(--brand);
+  color: #1a1d21;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.brand-name {
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.text-brand {
+  color: var(--brand) !important;
+}
+
+.navbar .nav-link.active {
+  color: #fff;
+  box-shadow: inset 0 -2px 0 var(--brand);
+}
+
+.user-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  color: var(--bs-secondary-color);
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--brand);
+  color: #1a1d21;
+  font-weight: 700;
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-lg {
+  width: 52px;
+  height: 52px;
+  font-size: 1.3rem;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-brand {
+  background: var(--brand);
+  border: 1px solid var(--brand);
+  color: #1a1d21;
+  font-weight: 600;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background: var(--brand-hover);
+  border-color: var(--brand-hover);
+  color: #1a1d21;
+}
+
+.btn-brand:disabled {
+  background: var(--brand);
+  color: #1a1d21;
+  opacity: 0.6;
+}
+
+.btn-brand-outline {
+  background: transparent;
+  border: 1px solid var(--brand);
+  color: var(--brand);
+  font-weight: 600;
+}
+
+.btn-brand-outline:hover,
+.btn-brand-outline:focus {
+  background: var(--brand);
+  color: #1a1d21;
+}
+
+/* ---------- Headings ---------- */
+
+.section-title {
+  display: inline-block;
+  font-weight: 700;
+  padding-bottom: 0.35rem;
+  border-bottom: 3px solid var(--brand);
+}
+
+/* ---------- Cards and item tiles ---------- */
+
+.card {
+  border-color: #343a40;
+}
+
+.item-card {
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.item-card:hover {
+  transform: translateY(-4px);
+  border-color: #5c636a;
+}
+
+.item-tile {
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: 700;
+  border-top-left-radius: var(--bs-card-inner-border-radius);
+  border-top-right-radius: var(--bs-card-inner-border-radius);
+}
+
+.item-tile-lg {
+  height: 200px;
+  font-size: 4.5rem;
+}
+
+.tile-0 { background: #3b3f8f; color: #c7d2fe; }
+.tile-1 { background: #14532d; color: #bbf7d0; }
+.tile-2 { background: #7c2d12; color: #fed7aa; }
+.tile-3 { background: #134e4a; color: #99f6e4; }
+.tile-4 { background: #581c87; color: #e9d5ff; }
+.tile-5 { background: #713f12; color: #fde68a; }
+
+.price-big {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--brand);
+  line-height: 1.1;
+}
+
+/* Small rounded badges, e.g. "Winning" or "Ending soon" */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.status-brand   { background: rgba(245, 179, 1, 0.15);  color: #f5b301; border-color: rgba(245, 179, 1, 0.35); }
+.status-success { background: rgba(34, 197, 94, 0.15);  color: #4ade80; border-color: rgba(34, 197, 94, 0.35); }
+.status-danger  { background: rgba(239, 68, 68, 0.15);  color: #f87171; border-color: rgba(239, 68, 68, 0.35); }
+.status-warning { background: rgba(251, 146, 60, 0.15); color: #fb923c; border-color: rgba(251, 146, 60, 0.35); }
+.status-muted   { background: rgba(173, 181, 189, 0.12); color: #adb5bd; border-color: rgba(173, 181, 189, 0.3); }
+
+/* Little number boxes (welcome strip, my bids, admin) */
+.stat-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: var(--bs-tertiary-bg);
+  border: 1px solid #343a40;
+}
+
+.stat-box i {
+  font-size: 1.4rem;
+}
+
+.stat-number {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* ---------- Login page ---------- */
+
+.nav-pills .nav-link {
+  color: var(--bs-secondary-color);
+  font-weight: 600;
+}
+
+.nav-pills .nav-link.active {
+  background: var(--brand);
+  color: #1a1d21;
+}
+
+.role-option {
+  cursor: pointer;
+}
+
+.btn-check:checked + .role-option {
+  border-color: var(--brand);
+  background: rgba(245, 179, 1, 0.12);
+  color: var(--brand);
+}
+
+.password-meter {
+  height: 4px;
+}
+
+/* ---------- FAQ ---------- */
+
+details {
+  background: var(--bs-tertiary-bg);
+  border: 1px solid #343a40;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+details summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Respect "reduce motion" */
+@media (prefers-reduced-motion: reduce) {
+  .item-card {
+    transition: none;
+  }
+  .item-card:hover {
+    transform: none;
+  }
+}
+
+.item-photo {
+  display: block;
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-top-left-radius: var(--bs-card-inner-border-radius);
+  border-top-right-radius: var(--bs-card-inner-border-radius);
+}
+.item-photo-lg { height: 200px; }
