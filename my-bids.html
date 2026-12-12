@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My bids | RidIt</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header"></header>
+
+<main id="main">
+  <nav aria-label="Breadcrumb" class="container mt-3">
+    <ol class="breadcrumb mb-0">
+      <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+      <li class="breadcrumb-item active" aria-current="page">My bids</li>
+    </ol>
+  </nav>
+
+  <section class="container my-4" aria-labelledby="myBidsTitle">
+    <h1 id="myBidsTitle" class="section-title h3 mb-4">My bids</h1>
+
+    <div class="row g-3 mb-4">
+      <div class="col-6 col-md-3"><div class="stat-box"><i class="bi bi-trophy" style="color:#4ade80" aria-hidden="true"></i><div><div class="stat-number" id="countWinning">0</div><div class="small text-body-secondary">Winning</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="stat-box"><i class="bi bi-arrow-down-circle" style="color:#fb923c" aria-hidden="true"></i><div><div class="stat-number" id="countOutbid">0</div><div class="small text-body-secondary">Outbid</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="stat-box"><i class="bi bi-bag-check" style="color:#f5b301" aria-hidden="true"></i><div><div class="stat-number" id="countWon">0</div><div class="small text-body-secondary">Won</div></div></div></div>
+      <div class="col-6 col-md-3"><div class="stat-box"><i class="bi bi-x-circle" style="color:#adb5bd" aria-hidden="true"></i><div><div class="stat-number" id="countLost">0</div><div class="small text-body-secondary">Lost</div></div></div></div>
+    </div>
+
+    <div id="pageMessage" class="d-none" role="alert"></div>
+
+    <div class="card">
+      <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
+          <thead>
+            <tr>
+              <th scope="col">Item</th>
+              <th scope="col">My highest bid</th>
+              <th scope="col">Times I bid</th>
+              <th scope="col">Status</th>
+              <th scope="col">Auction</th>
+              <th scope="col"><span class="visually-hidden">Action</span></th>
+            </tr>
+          </thead>
+          <!-- my-bids.js adds one row per item -->
+          <tbody id="bidsBody">
+            <tr><td colspan="6" class="text-body-secondary">Loading your bids…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/my-bids.js"></script>
+</body>
+</html>
